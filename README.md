@@ -41,8 +41,9 @@ The model decomposes contractor pricing across 4 core cost pillars:
 ├── Automated\_Should\_Cost\_Model.xlsx # Master financial model with dynamic formulas & KPI summary 
 ├── should\_cost\_data.csv # Raw parametric cost breakdown dataset for BI dashboards 
 ├── should\_cost\_dashboard\_preview.png # High-res visual waterfall chart preview 
-└── UAE\_Should\_Cost\_Model\_Project\_Guide.docx # Executive commercial case study &amp; negotiation guide
+└── UAE\_Should\_Cost\_Model\_Project\_Guide.docx # Executive commercial case study & negotiation guide
 
+```
 ##  Tools & Technologies Used
 * **Excel (openpyxl):** Dynamic `=SUMIF()`, parametric cost formulas, and structured financial architecture.
 * **Python (data-craft / house):** Custom publication-quality waterfall visualizer for cost variance analysis.
