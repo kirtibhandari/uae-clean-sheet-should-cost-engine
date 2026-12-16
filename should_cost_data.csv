@@ -1,0 +1,13 @@
+﻿Cost_Category,Cost_Element,Unit_of_Measure,Quantity,Supplier_Quoted_Rate_AED,Supplier_Total_Quoted_AED,Clean_Sheet_Benchmark_Rate_AED,Clean_Sheet_Total_AED,Variance_Savings_AED,Savings_Pct,Negotiation_Leverage_Category
+Direct Materials,High-Density Smart PDUs (42U),Units,20,18000,360000,15000,300000,60000,0.1667,OEM Volume Rebate & Direct Sourcing
+Direct Materials,Modular Uninterruptible Power Supply (100kVA),Units,4,110000,440000,95000,380000,60000,0.1364,LME Raw Material Index Normalization
+Direct Materials,Low-Voltage Copper Busbars & Cabling,Meters,500,600,300000,560,280000,20000,0.0667,Copper Spot Market Price Benchmarking
+Direct Materials,Precision Cooling & Environmental Monitors,Sets,8,37500,300000,35000,280000,20000,0.0667,Standardized Vendor Approved List
+Direct Labor,Senior Electrical Installation Engineers,Hours,600,350,210000,280,168000,42000,0.2000,UAE Mainland Standard Engineering Rates
+Direct Labor,Certified Cable Technicians & Wiremen,Hours,1200,120,144000,95,114000,30000,0.2083,Normalized Trade Hourly Benchmarks
+Direct Labor,HSE & QA/QC Site Inspectors,Hours,200,180,36000,140,28000,8000,0.2222,Blended Supervisory Rate Alignment
+Logistics & Duties,GCC Customs Duty (GCC Tariff),Lump Sum,1,70000,70000,62000,62000,8000,0.1143,Actual 5% GCC Tariff vs 5.6% Markup
+Logistics & Duties,Specialized Freight & Port Clearance (Khafji/Jebel Ali),Lump Sum,1,90000,90000,58000,58000,32000,0.3556,Direct Carrier Freight Rate Matrix
+Overhead & Site Services,"Testing, Commissioning & Site Tooling",Lump Sum,1,80000,80000,80000,80000,0,0.0000,Full Acceptance of Necessary Scope
+Overhead & Site Services,CAR Insurance & Local Permit Fees,Lump Sum,1,40000,40000,40000,40000,0,0.0000,Fixed Third-Party Pass-Through
+Contractor Profit & Margin,Contractor Risk Premium & Profit,Percentage,1,330000,330000,210000,210000,120000,0.3636,Cap Margin to 11.6% (12% Market Ceiling)
