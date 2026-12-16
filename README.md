@@ -37,7 +37,7 @@ The model decomposes contractor pricing across 4 core cost pillars:
 
 ## 📁 Repository Structure 
 
-\`\`\`text 
+```
 ├── Automated\_Should\_Cost\_Model.xlsx # Master financial model with dynamic formulas & KPI summary 
 ├── should\_cost\_data.csv # Raw parametric cost breakdown dataset for BI dashboards 
 ├── should\_cost\_dashboard\_preview.png # High-res visual waterfall chart preview 
